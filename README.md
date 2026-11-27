@@ -1,139 +1,113 @@
-# PalaPili — AI Image & Video Creation on an Infinite Canvas
+# PalaPili
 
-**One Canvas. Multiple AI Models. Endless Creative Possibilities.**
+Generate images, create videos, and edit photos on one browser canvas — powered by leading AI models under a single account.
 
-PalaPili is an AI-powered visual creation studio that brings image generation, video creation, and AI-powered editing into one workspace. Explore ideas, compare models, refine visuals, and build on your best results without constantly switching between tools.
-
-🌐 **Website:** [https://palapili.com](https://palapili.com)  
-🎨 **Start Creating:** [Open PalaPili Studio](https://palapili.com/studio/image)
+**[Website](https://palapili.com)** · **[Image Studio](https://palapili.com/studio/image)** · **[Video Studio](https://palapili.com/studio/video)** · **[Infinite Canvas](https://palapili.com/ai-infinite-canvas)** · **[AI Image Tools](https://palapili.com/ai-image-tools)** · **[Prompt Library](https://palapili.com/explore)** · **[Pricing](https://palapili.com/pricing)**
 
 ---
 
-## ✨ What Is PalaPili?
+PalaPili brings image generation, video creation, photo editing tools, and a 2D visual workspace together in your browser. Start from a text description or your own photos, compare models side by side, make targeted edits without starting over, and download your original high-resolution files.
 
-Creating great visuals often means juggling different AI tools, repeating prompts, and moving files between applications.
+Nothing needs to be installed — open [palapili.com](https://palapili.com) in any desktop or mobile browser and sign in with Google or X to start.
 
-PalaPili brings your creative process together in one place. Use multiple AI models to explore visual ideas, generate images and videos, edit existing photos with natural-language instructions, and refine promising results through an iterative workflow.
+## What You Can Create
 
-Whether you're developing a concept, producing marketing assets, or experimenting with visual styles, PalaPili helps you move from an initial idea to a more polished result.
+### AI Image Generation
 
-## 🚀 Key Features
+Create illustrations, portraits, product shots, and concept visuals from text prompts or reference photos in [Image Studio](https://palapili.com/studio/image) ([overview](https://palapili.com/ai-image-generator)).
 
-### 🖼️ AI Image Generation
+- **Multiple models in one place:** GPT Image 2, GPT Image 2.5 & 2.6 (Flare and Sunburst), Nano Banana Pro / 2 / 2.1 / 2 Lite ([Nano Banana Pro](https://palapili.com/nano-banana-pro)), Seedream 5.0 Flash, and Grok Imagine Image 2.0 ([GPT Image](https://palapili.com/gpt-image-generator)).
+- **Multi-image references:** Attach up to 14 reference images on supported models to carry consistent characters, outfits, products, or visual styles across new scenes.
+- **Print-ready resolutions & ratios:** Generate at 1K, 2K, or 4K (4,096 px) in 10+ aspect ratios (`1:1`, `16:9`, `9:16`, `21:9`, `4:3`, `3:4`, `3:2`, `2:3`, `5:4`, `4:5`).
 
-Turn text prompts and visual references into images with a selection of AI models. Explore different styles, compositions, and creative directions from one workspace.
+### AI Video Creation & Image-to-Video
 
-- Generate images from natural-language prompts
-- Explore different models and visual styles
-- Use reference images to guide your results
-- Iterate on concepts to discover stronger variations
+Turn text descriptions or still photos into motion clips in [Video Studio](https://palapili.com/studio/video) ([overview](https://palapili.com/ai-video-generator)).
 
-### 🎬 AI Video Creation
+- **Video models included:** Kling 3.0, MiniMax H3 / H3 Max / H3 Max Turbo, Seedance 2.5 & 2.0 ([Seedance](https://palapili.com/seedance-ai-video-generator)), and Wan 3.0.
+- **Image-to-video control:** Animate a portrait, product shot, or concept frame with start/end frame guidance and camera motion ([Image to Video](https://palapili.com/image-to-video)).
+- **Synchronized audio & flexible formats:** Generate clips with native sound and ambient audio on supported models (including MiniMax H3 and Seedance 2.5) in widescreen (`16:9`), vertical (`9:16`), or square formats.
 
-Bring visual ideas to life with AI-powered video generation. Explore motion-based storytelling and create visual content for creative projects, campaigns, and social media.
+### Infinite Canvas Workspace
 
-- Turn creative ideas into video concepts
-- Explore supported video-generation models
-- Develop visual ideas through an iterative workflow
+Work spatially on [AI Infinite Canvas](https://palapili.com/ai-infinite-canvas) when linear chat threads get messy.
 
-*Available options depend on the selected model and current product capabilities.*
+- Place prompts, uploaded references, generated images, and video clips anywhere on a pan-and-zoom 2D board.
+- Branch alternate variations from any card while keeping earlier versions untouched on the board.
+- Pass any generated result straight into the next generation as a visual reference.
+- Edit directly on the canvas: crop, split panels, mask areas, upscale, relight, change camera angles, trim audio, or frame angles in the built-in 3D director view.
 
-### 🎨 AI Photo Editing
+### Prompt Library, Topics & Personal Workspace
 
-Edit existing images by describing the changes you want in natural language. Refine a photo without having to recreate the entire image from scratch.
+- **Prompt inspiration:** Browse ready-to-run image and video recipes in the [Prompt Library](https://palapili.com/explore) or themed collections in [Topics](https://palapili.com/topics), then open any prompt in the studio to remix it.
+- **Private organization:** Keep generated results in **Creations** and save reusable references in **Elements**. Uploads and generations stay private to your account unless you choose to share a link.
 
-- **Generative inpainting:** Modify selected areas of an image
-- **Background replacement:** Create a different setting for your subject
-- **Object removal:** Remove unwanted elements
-- **Lighting and color refinement:** Adjust the visual atmosphere
-- **Image upscaling:** Enhance image detail and resolution
+## AI Photo Editing Tools
 
-Explore the [AI Photo Editor](https://palapili.com/ai-photo-editor).
+For focused one-step edits, open the full [AI Photo Editor](https://palapili.com/ai-photo-editor) or jump directly to any of the 12 dedicated tools in [AI Image Tools](https://palapili.com/ai-image-tools):
 
-### ♾️ Infinite Canvas Workspace
-
-Keep creative exploration and refinement in a visual workspace instead of scattering your work across multiple tools and tabs.
-
-- Organize ideas and visual references
-- Explore alternative creative directions
-- Revisit and refine generated results
-- Build on existing images throughout the creative process
-
-### 🔄 Multi-Model Creative Workflow
-
-Different AI models excel at different tasks. PalaPili brings multiple image and video generation options together so you can choose an engine that fits your creative goal.
-
-Move between idea exploration, generation, editing, and refinement in one connected workflow.
-
-## 🛠️ How It Works
-
-```mermaid
-flowchart TD
-    A["💡 Start with an Idea"] --> B["✍️ Write a Prompt or Add References"]
-    B --> C["🤖 Choose an AI Model"]
-    C --> D["🖼️ Generate an Image or Video"]
-    D --> E["🎨 Edit and Refine"]
-    E --> F{"Happy with the Result?"}
-    F -- "Not Yet" --> C
-    F -- "Yes" --> G["✨ Finalize Your Visual"]
-```
-
-1. **Start with an idea** — Describe what you want to create or upload an existing image.
-2. **Choose your tools** — Select an available AI model and configure its supported options.
-3. **Create and explore** — Generate visuals and experiment with different directions.
-4. **Refine your results** — Use AI editing and iterative improvements to get closer to your vision.
-5. **Finalize your work** — Continue refining or use your finished visual in your creative projects.
-
-## 👥 Who Is PalaPili For?
-
-PalaPili is designed for people who create, communicate, and tell stories through visuals.
-
-- **Designers:** Explore concepts, compositions, and visual directions.
-- **Content creators:** Produce images and videos for digital content.
-- **Marketers:** Develop campaign visuals, promotional assets, and creative variations.
-- **E-commerce teams:** Experiment with product imagery and marketing visuals.
-- **Artists and visual storytellers:** Explore styles and turn ideas into visual experiments.
-- **Creative teams:** Bring visual exploration and AI-assisted production into a shared creative workflow.
-
-## 💡 Why PalaPili?
-
-| Challenge | How PalaPili Helps |
+| Tool | What It Does |
 |---|---|
-| Switching between multiple AI tools | Access multiple supported models in one studio |
-| Starting over to change an existing image | Refine images with AI-powered editing |
-| Losing track of creative directions | Explore ideas on an infinite canvas |
-| Repeating the same manual editing steps | Use natural-language instructions for supported edits |
-| Searching for the right visual style | Experiment with models, prompts, and variations |
+| [AI Image Enhancer](https://palapili.com/image-enhancer) | Restore sharpness and clarity in blurry portraits or product photos |
+| [AI Image Upscaler](https://palapili.com/image-upscaler) | Enlarge low-resolution images up to 4K detail |
+| [Denoise AI](https://palapili.com/denoise-ai) | Clean high-ISO grain and low-light noise while keeping fine texture |
+| [AI Image Inpaint](https://palapili.com/image-inpaint) | Brush over any area and replace or retouch it with a text prompt |
+| [AI Object Remover](https://palapili.com/object-remover) | Erase people, clutter, wires, or unwanted distractions |
+| [AI Background Remover](https://palapili.com/background-remover) | Cut out subjects in one click with transparent PNG export |
+| [AI Background Changer](https://palapili.com/background-changer) | Swap photo backdrops with matched lighting and shadows |
+| [AI Image Expander](https://palapili.com/ai-image-expander) | Uncrop and extend image borders to fit any aspect ratio |
+| [AI Image Relight](https://palapili.com/image-relight) | Shift scene lighting direction, warmth, and mood |
+| [Change Camera Angle](https://palapili.com/change-camera-angle) | Rotate the camera viewpoint while keeping your subject consistent |
+| [AI Clothes Changer](https://palapili.com/ai-clothes-changer) | Try on new outfits and styles from a portrait photo |
+| [AI Face Swap](https://palapili.com/ai-face-swap) | Swap faces in portraits with matched lighting and skin tone |
 
-## 🌐 Get Started
+## How a Typical Project Flows
 
-Ready to explore your next creative idea?
+1. **Start with an idea or photo** — Write a short prompt, remix a recipe from the Prompt Library, or drop your own images onto the canvas.
+2. **Pick your model and settings** — Choose an image, video, or photo tool model, set your aspect ratio and resolution, and preview the exact credit cost before running.
+3. **Compare and refine** — Run variations side by side, touch up areas with inpainting, relighting, or background tools, or animate a still image into video.
+4. **Download originals** — Save your full-resolution images and videos directly from your workspace.
 
-- **Website:** [palapili.com](https://palapili.com)
-- **AI Image & Video Studio:** [Start Creating](https://palapili.com/studio/image)
-- **AI Photo Editor:** [Edit Images with AI](https://palapili.com/ai-photo-editor)
+## Who Uses PalaPili
 
-Visit the website to explore current features and available plans.
+- **Designers & creative directors** testing visual directions, storyboards, and moodboards on a 2D board.
+- **E-commerce sellers** cutting out product photos, swapping studio backdrops, upscaling catalog shots to 4K, and generating short product clips.
+- **Marketing teams & agencies** producing ad variations, seasonal campaign visuals, and consistent brand imagery.
+- **Content creators** creating 9:16 thumbnails, visual backdrops, and short motion clips with audio for YouTube, TikTok, and social feeds.
+- **Artists & visual storytellers** exploring styles across different image and video models without juggling multiple subscriptions.
 
-## 🏢 About
+## Plans & Credits
 
-PalaPili is developed by **Crownbyte Ltd.**, a software company building AI-powered tools and digital products that help people create and work more efficiently.
+Every new account starts with **10 free starter credits** upon signing in with Google or X — no credit card required.
 
-## 🤝 Feedback & Contact
+| Plan | Monthly | Yearly | Monthly Credits | Concurrent Runs | Max Resolution | Storage |
+|---|---|---|---|---|---|---|
+| **Free** | $0 | $0 | 10 starter credits | 1 | 1,024 px (1K) | 1 GB |
+| **Pro** | $9.99/mo | $95.88/yr | 1,000 | 2 | 2,048 px (2K) | 5 GB |
+| **Max** *(Most popular)* | $29.99/mo | $287.88/yr | 3,300 (3,000 + 300 bonus) | 3 | 4,096 px (4K) | 15 GB |
+| **Ultra** | $59.99/mo | $575.88/yr | 7,000 (6,000 + 1,000 bonus) | 4 | 4,096 px (4K) | 30 GB |
 
-Have feedback, ideas, or questions about PalaPili?
+- **Pay-as-you-go credit packs (optional, never expire):** Available with or without a subscription — **$10** (800 credits), **$20** (1,600 credits), **$50** (4,500 credits), **$100** (9,000 credits), and **$500** (50,000 credits).
+- **Preview before you spend:** Exact credit costs appear before every run. If a generation fails or times out, spent credits are automatically refunded to your balance.
+- **Commercial usage & privacy:** Paid creations are watermark-free and come with commercial usage rights. Your private uploads and prompts are never used to train external AI models.
 
-Visit [PalaPili](https://palapili.com) to explore the product and find the available support options.
+See full details on the [Pricing page](https://palapili.com/pricing).
 
-If you're viewing this repository on GitHub, you can also use the repository's **Issues** tab to report documentation or repository-related problems.
+## Contact, Support & Links
+
+PalaPili is built by **Crownbyte Ltd.** (United Kingdom).
+
+- **Website:** [https://palapili.com](https://palapili.com)
+- **X (Twitter):** [@palapilidotcom](https://x.com/palapilidotcom)
+- **Support Email:** support@palapili.com
+- **Contact Page:** [palapili.com/contact](https://palapili.com/contact)
+- **About & Policies:** [About](https://palapili.com/about) · [Privacy Policy](https://palapili.com/privacy) · [Terms](https://palapili.com/terms) · [Refund Policy](https://palapili.com/refunds)
+
+You can also open a GitHub issue in this repository for product feedback, feature suggestions, or documentation questions.
 
 ---
 
 <p align="center">
-  <strong>PalaPili</strong><br />
-  Create more. Explore further. All on one canvas.
-</p>
-
-<p align="center">
-  Built by Crownbyte Ltd. © 2026 PalaPili.
+  <strong>PalaPili</strong> — Visual AI Studio on an Infinite Canvas<br />
+  Crownbyte Ltd. © 2026 PalaPili
 </p>
